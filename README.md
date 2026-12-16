@@ -8,7 +8,7 @@ The user can change the items quantity
 The user can log into the application with a username and password
 The user is also able to create a new user with his own password
 The Application would ask for SMS permission to send the user SMS notifications if an item is low.	
-###What screens and features were necessary to support user needs and produce a user-centered UI for the app? 
+### What screens and features were necessary to support user needs and produce a user-centered UI for the app? 
 A key feature is to keep the middle of the screen reserved for the most important parts of the application. For example, the Login screen has the input fields for his username and password, as that’s what he would be expecting. Then at the table screen, the list takes up most of the screen to list all the items they would need. On the bottom of the screen, that space is reserved for quick navigation to the other screen in the app. This is a strategic decision because typically when a phone is held up, their hand is close to the bottom of the phone, where their thumb or fingers will rest. Having the navigation buttons closer to those resting fingers give the user an intuitive way to access it without too much difficulty. Also, the user wanted to be able to receive SMS notifications, so I left that screen in the settings screen. There is also a profile part for the user to display their account, along with a way to log off the application.
 
 ### How did you approach the process of coding your app? 
