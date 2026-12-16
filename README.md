@@ -1,9 +1,23 @@
 # CS360-Project-Three
 CS 360 Project Files
 
-Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
-What screens and features were necessary to support user needs and produce a user-centered UI for the app? How did your UI designs keep users in mind? Why were your designs successful?
-How did you approach the process of coding your app? What techniques or strategies did you use? How could those techniques or strategies be applied in the future?
-How did you test to ensure your code was functional? Why is this process important, and what did it reveal?
-Consider the full app design and development process from initial planning to finalization. Where did you have to innovate to overcome a challenge?
+###Briefly summarize the requirements and goals of the app you developed. 
+For this project, there were many goals to achieve to many a function inventory application:
+The user can add and remove items into a list.
+The user can change the items quantity
+The user can log into the application with a username and password
+The user is also able to create a new user with his own password
+The Application would ask for SMS permission to send the user SMS notifications if an item is low.	
+###What screens and features were necessary to support user needs and produce a user-centered UI for the app? 
+A key feature is to keep the middle of the screen reserved for the most important parts of the application. For example, the Login screen has the input fields for his username and password, as that’s what he would be expecting. Then at the table screen, the list takes up most of the screen to list all the items they would need. On the bottom of the screen, that space is reserved for quick navigation to the other screen in the app. This is a strategic decision because typically when a phone is held up, their hand is close to the bottom of the phone, where their thumb or fingers will rest. Having the navigation buttons closer to those resting fingers give the user an intuitive way to access it without too much difficulty. Also, the user wanted to be able to receive SMS notifications, so I left that screen in the settings screen. There is also a profile part for the user to display their account, along with a way to log off the application.
+
+###How did you approach the process of coding your app? 
+Coding the application, I’ll confess was a very difficult part of the process, as I was still learning the basics of the Android platform. After re-designing the layout, I tried to break down the project into sections based on priority: First, get each screen layout formatted in a visually appealing way, then make then connect, and then worry about each screen’s functionality one by one. I started with the most general features, then work further down to the specifics once the foundation was established. After connecting the screens, then I had to make sure the widgets in each page were functional, using the appropriate code and adapters required to make them interactable. Then I had to work on SQLite and make sure that a proper database with the necessary tables were built so that I can test the functionality of the code, using CRUD operations. 
+
+###How did you test to ensure your code was functional? 
+Thanks Android Studio’s features, such as emulation, and even found a tab to interact with a database through a query system, I was able to test and make sure that the application was working as intended. It was extremely exhausting to run into problem after problem, and not getting a clear answer to each hurdle I was hitting. After all this, I still have a lot of learn about the Android environment, but I’m still glad to have at least developed something basic enough for it to function, and then I could later refine it to make it more visually appealing and fix out any bugs or kinks with the code. I’m sure that there exist better methods to test, but until I learn better, I’m just going to continue slamming my head against the code until something works. Eventually, that strategy works.
+
+###Consider the full app design and development process from initial planning to finalization. 
+From the beginning, I only had an idea of how to plan out an Android application and foolishly assume it wouldn’t be so difficult. Sooner that later, those assumptions proved how difficult it is throughout the entire process: It is critical to make a clear outline of what the user is expecting, make clear designs and wireframes to have an ideal goal of what and how the application should do. Having plenty of resources and references definite helped the entire process. If there’s anything to value from this entire process is that it’s important to plan out and even more important is to have the flexible to adapt, change and alter the plan if something arises.
 In what specific component of your mobile app were you particularly successful in demonstrating your knowledge, skills, and experience?
+I was happy that through many guides, especially YouTube, to create the navigation part at the bottom of the screen, as I had the idea in my mind, but had no close how to implement it, making it switch fragments on the main screen, which was pretty cool. I also really was glad to figure out the RecyclerView and make it showcase each item along with the buttons adjacent to their quantity. I’m sure there are many awesome features that the Android platform can provide, so until then I’m going to spend some time reviewing the basics, so that when I need to developer bigger, more complicated projects, it won’t be such a struggle. 
